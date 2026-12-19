@@ -17,3 +17,5 @@ Open `index.html` using Live Server.
 
 ## Author
 Eaint Thet Nadi Linn
+## Project Status
+The student directory project is completed.
